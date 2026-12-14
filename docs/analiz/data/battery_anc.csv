@@ -1,0 +1,13 @@
+key,duration,strategy,total,arb,pfk,sfk,total_2y,capex,payback,npv
+1h_arbitraj,1h,Yalnız arbitraj,16194,16194,0,0,14886,253000.0,,-180397.0
+1h_pfk+arbitraj,1h,PFK + arbitraj,361568,1726,359843,0,279590,253000.0,1.0,2188847.0
+1h_pfk+sfk+arbitraj,1h,PFK + SFK + arbitraj,436763,174,294135,142454,343459,253000.0,1.0,2704680.0
+1h_pfk+sfk+arbitraj_mukemmel,1h,PFK + SFK + arbitraj (mükemmel öngörü),436846,308,294218,142320,343558,,,
+2h_arbitraj,2h,Yalnız arbitraj,27522,27522,0,0,24965,396000.0,,-267441.0
+2h_pfk+arbitraj,2h,PFK + arbitraj,362278,4359,357919,0,280321,396000.0,2.0,2028964.0
+2h_pfk+sfk+arbitraj,2h,PFK + SFK + arbitraj,571021,335,191094,379593,455860,396000.0,1.0,3460928.0
+2h_pfk+sfk+arbitraj_mukemmel,2h,PFK + SFK + arbitraj (mükemmel öngörü),571178,545,191390,379244,456007,,,
+4h_arbitraj,4h,Yalnız arbitraj,40758,40758,0,0,36927,660000.0,,-480803.0
+4h_pfk+arbitraj,4h,PFK + arbitraj,362983,7078,355905,0,280950,660000.0,2.0,1729640.0
+4h_pfk+sfk+arbitraj,4h,PFK + SFK + arbitraj,573310,160,191078,382072,457703,660000.0,2.0,3172470.0
+4h_pfk+sfk+arbitraj_mukemmel,4h,PFK + SFK + arbitraj (mükemmel öngörü),573483,565,191022,381896,457882,,,

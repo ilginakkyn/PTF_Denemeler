@@ -1,0 +1,33 @@
+key,demand,supply,storage,variant,demand_twh,avg_price,solar_capture_ratio,wind_capture_ratio,zero_price_hours,curtail_twh,curtail_share_vre,vre_share,gas_twh,coal_twh,spread4,unserved_gwh
+dusuk|uep2022|yok,Düşük (%2.5/yıl),UEP 2022 (82.5 GW),Depolama yok,ortalama hidroloji,451.0,43.2,0.54,0.947,1627,2.3,0.013,0.38,56.3,104.3,40.8,0.0
+dusuk|uep2022|uep_7.5GW_2s,Düşük (%2.5/yıl),UEP 2022 (82.5 GW),7.5 GW / 2 saat (UEP),ortalama hidroloji,451.0,43.5,0.604,0.941,1421,1.1,0.007,0.382,54.0,103.7,32.7,0.0
+dusuk|uep2022|yuksek_20GW_4s,Düşük (%2.5/yıl),UEP 2022 (82.5 GW),20 GW / 4 saat,ortalama hidroloji,451.0,45.4,0.863,0.924,661,0.3,0.002,0.384,49.0,103.9,11.1,0.0
+dusuk|mevcut_hiz|yok,Düşük (%2.5/yıl),Mevcut hız (95 GW),Depolama yok,ortalama hidroloji,451.0,40.3,0.314,0.992,2432,10.3,0.055,0.396,58.5,104.2,53.5,0.0
+dusuk|mevcut_hiz|uep_7.5GW_2s,Düşük (%2.5/yıl),Mevcut hız (95 GW),7.5 GW / 2 saat (UEP),ortalama hidroloji,451.0,40.0,0.356,0.978,2317,7.0,0.037,0.403,55.7,103.0,47.4,0.0
+dusuk|mevcut_hiz|yuksek_20GW_4s,Düşük (%2.5/yıl),Mevcut hız (95 GW),20 GW / 4 saat,ortalama hidroloji,451.0,41.0,0.652,0.948,1461,1.1,0.006,0.416,48.5,98.5,23.2,0.0
+dusuk|hedef_120|yok,Düşük (%2.5/yıl),120 GW hedefi,Depolama yok,ortalama hidroloji,451.0,30.3,0.221,0.956,3414,31.2,0.124,0.491,49.3,86.4,46.5,0.0
+dusuk|hedef_120|uep_7.5GW_2s,Düşük (%2.5/yıl),120 GW hedefi,7.5 GW / 2 saat (UEP),ortalama hidroloji,451.0,29.7,0.248,0.939,3415,26.8,0.106,0.5,47.9,84.7,42.2,0.0
+dusuk|hedef_120|yuksek_20GW_4s,Düşük (%2.5/yıl),120 GW hedefi,20 GW / 4 saat,ortalama hidroloji,451.0,27.6,0.457,0.851,3477,14.4,0.057,0.528,44.4,78.8,26.4,0.0
+baz|uep2022|yok,Baz — UEP (510 TWh),UEP 2022 (82.5 GW),Depolama yok,ortalama hidroloji,510.5,56.3,0.679,0.955,707,0.3,0.002,0.34,81.7,122.3,39.0,0.0
+baz|uep2022|uep_7.5GW_2s,Baz — UEP (510 TWh),UEP 2022 (82.5 GW),7.5 GW / 2 saat (UEP),ortalama hidroloji,510.5,56.7,0.739,0.954,497,0.0,0.0,0.34,78.7,123.5,29.4,0.0
+baz|uep2022|yuksek_20GW_4s,Baz — UEP (510 TWh),UEP 2022 (82.5 GW),20 GW / 4 saat,ortalama hidroloji,510.5,57.3,0.89,0.951,116,0.0,0.0,0.34,71.7,127.6,12.0,0.0
+baz|mevcut_hiz|yok,Baz — UEP (510 TWh),Mevcut hız (95 GW),Depolama yok,ortalama hidroloji,510.5,52.5,0.46,0.982,1576,3.1,0.016,0.364,84.9,117.5,56.3,0.0
+baz|mevcut_hiz|uep_7.5GW_2s,Baz — UEP (510 TWh),Mevcut hız (95 GW),7.5 GW / 2 saat (UEP),ortalama hidroloji,510.5,52.7,0.512,0.975,1368,1.6,0.008,0.367,81.1,118.1,47.9,0.0
+baz|mevcut_hiz|yuksek_20GW_4s,Baz — UEP (510 TWh),Mevcut hız (95 GW),20 GW / 4 saat,ortalama hidroloji,510.5,54.0,0.768,0.964,479,0.0,0.0,0.37,69.4,120.8,21.6,0.0
+baz|hedef_120|yok,Baz — UEP (510 TWh),120 GW hedefi,Depolama yok,ortalama hidroloji,510.5,40.5,0.307,0.945,2598,16.2,0.064,0.463,64.3,102.6,56.1,0.0
+baz|hedef_120|uep_7.5GW_2s,Baz — UEP (510 TWh),120 GW hedefi,7.5 GW / 2 saat (UEP),ortalama hidroloji,510.5,40.1,0.342,0.933,2516,12.5,0.05,0.47,61.6,101.5,50.5,0.0
+baz|hedef_120|yuksek_20GW_4s,Baz — UEP (510 TWh),120 GW hedefi,20 GW / 4 saat,ortalama hidroloji,510.5,39.7,0.575,0.895,1990,4.3,0.017,0.486,54.0,97.4,28.6,0.0
+yuksek|uep2022|yok,Yüksek (%4.7/yıl),UEP 2022 (82.5 GW),Depolama yok,ortalama hidroloji,560.0,66.5,0.744,0.969,283,0.0,0.0,0.31,110.1,132.6,37.8,17.8
+yuksek|uep2022|uep_7.5GW_2s,Yüksek (%4.7/yıl),UEP 2022 (82.5 GW),7.5 GW / 2 saat (UEP),ortalama hidroloji,560.0,66.8,0.786,0.967,179,0.0,0.0,0.31,107.9,134.5,29.3,0.0
+yuksek|uep2022|yuksek_20GW_4s,Yüksek (%4.7/yıl),UEP 2022 (82.5 GW),20 GW / 4 saat,ortalama hidroloji,560.0,67.7,0.9,0.964,0,0.0,0.0,0.31,102.8,140.6,13.5,0.0
+yuksek|mevcut_hiz|yok,Yüksek (%4.7/yıl),Mevcut hız (95 GW),Depolama yok,ortalama hidroloji,560.0,62.4,0.565,0.985,920,0.8,0.004,0.336,111.1,125.1,54.8,25.4
+yuksek|mevcut_hiz|uep_7.5GW_2s,Yüksek (%4.7/yıl),Mevcut hız (95 GW),7.5 GW / 2 saat (UEP),ortalama hidroloji,560.0,62.9,0.618,0.98,697,0.2,0.001,0.337,108.3,126.6,45.5,3.1
+yuksek|mevcut_hiz|yuksek_20GW_4s,Yüksek (%4.7/yıl),Mevcut hız (95 GW),20 GW / 4 saat,ortalama hidroloji,560.0,64.7,0.809,0.972,139,0.0,0.0,0.337,97.8,134.2,22.2,0.0
+yuksek|hedef_120|yok,Yüksek (%4.7/yıl),120 GW hedefi,Depolama yok,ortalama hidroloji,560.0,49.5,0.389,0.943,2047,8.1,0.032,0.437,84.2,113.1,60.4,0.0
+yuksek|hedef_120|uep_7.5GW_2s,Yüksek (%4.7/yıl),120 GW hedefi,7.5 GW / 2 saat (UEP),ortalama hidroloji,560.0,49.7,0.436,0.932,1867,5.6,0.022,0.441,80.9,113.3,53.3,0.0
+yuksek|hedef_120|yuksek_20GW_4s,Yüksek (%4.7/yıl),120 GW hedefi,20 GW / 4 saat,ortalama hidroloji,560.0,50.8,0.695,0.91,979,1.2,0.005,0.449,70.7,114.0,27.4,0.0
+baz|hedef_120|uep_7.5GW_2s|kurak,Baz — UEP (510 TWh),120 GW hedefi,7.5 GW / 2 saat (UEP),en kurak yıl (62 TWh hidro),510.5,43.3,0.363,0.936,2317,12.5,0.049,0.47,67.5,106.2,53.5,0.0
+baz|hedef_120|uep_7.5GW_2s|yagisli,Baz — UEP (510 TWh),120 GW hedefi,7.5 GW / 2 saat (UEP),en yağışlı yıl (109 TWh hidro),510.5,34.0,0.3,0.919,3097,12.9,0.051,0.469,53.5,93.0,46.2,0.0
+baz|hedef_120|uep_7.5GW_2s|co2=30,Baz — UEP (510 TWh),120 GW hedefi,7.5 GW / 2 saat (UEP),karbon $30/t,510.5,51.7,0.336,0.961,2516,12.5,0.05,0.47,65.1,95.1,63.0,0.0
+baz|hedef_120|uep_7.5GW_2s|co2=60,Baz — UEP (510 TWh),120 GW hedefi,7.5 GW / 2 saat (UEP),karbon $60/t,510.5,61.0,0.328,0.971,2516,12.5,0.05,0.47,84.7,61.9,73.9,0.0
+2025_model,—,—,—,2025 kalibrasyon,352.5,67.6,0.912,0.986,42,0.0,0.0,0.217,67.2,127.7,19.1,0.0

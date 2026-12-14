@@ -1,0 +1,25 @@
+key,system,system_label,event,label,variant,start,weather_year,avg_price,max_price,cap_hours,zero_hours,unserved_gwh,unserved_hours,peak_unserved_mw,peak_load_mw,storage_rev_usd_per_mw_week
+baz_normal_mevcut,baz,Baz 2030,normal,Sıradan bir hafta (karşılaştırma),mevcut sistem,23 May,2022,37.2,71.9,0,62,0.0,0,0.0,56614.4,808.9
+baz_normal_esnek,baz,Baz 2030,normal,Sıradan bir hafta (karşılaştırma),+2 GW esneklik,23 May,2022,37.2,71.9,0,62,0.0,0,0.0,56614.4,808.0
+baz_kis_karanlik_mevcut,baz,Baz 2030,kis_karanlik,Rüzgârsız ve bulutlu kış haftası,mevcut sistem,17 Dec,2020,82.5,95.0,43,0,0.0,0,0.0,63244.7,68.3
+baz_kis_karanlik_esnek,baz,Baz 2030,kis_karanlik,Rüzgârsız ve bulutlu kış haftası,+2 GW esneklik,17 Dec,2020,82.6,95.0,43,0,0.0,0,0.0,63244.7,50.5
+baz_sicak_dalga_mevcut,baz,Baz 2030,sicak_dalga,Sıcak hava dalgası (talep +%7),mevcut sistem,24 Jul,2025,71.5,95.0,44,13,0.0,0,0.0,76209.6,688.9
+baz_sicak_dalga_esnek,baz,Baz 2030,sicak_dalga,Sıcak hava dalgası (talep +%7),+2 GW esneklik,24 Jul,2025,71.2,95.0,44,11,0.0,0,0.0,76209.6,548.7
+baz_gaz_kesinti_mevcut,baz,Baz 2030,gaz_kesinti,Gaz arzı kesintisi (gaz santralleri −%40),mevcut sistem,27 Jan,2022,71.8,95.0,17,0,0.0,0,0.0,57612.6,109.9
+baz_gaz_kesinti_esnek,baz,Baz 2030,gaz_kesinti,Gaz arzı kesintisi (gaz santralleri −%40),+2 GW esneklik,27 Jan,2022,72.2,95.0,17,0,0.0,0,0.0,57612.6,75.0
+baz_santral_kaybi_mevcut,baz,Baz 2030,santral_kaybi,Büyük santral kaybı (−4.4 GW),mevcut sistem,24 Jul,2025,69.0,95.0,45,19,0.0,0,0.0,71223.9,764.5
+baz_santral_kaybi_esnek,baz,Baz 2030,santral_kaybi,Büyük santral kaybı (−4.4 GW),+2 GW esneklik,24 Jul,2025,69.7,95.0,45,16,0.0,0,0.0,71223.9,645.8
+baz_kurak_sicak_mevcut,baz,Baz 2030,kurak_sicak,Kurak yılda sıcak hafta (talep +%5),mevcut sistem,02 Aug,2021,73.5,95.0,30,6,0.0,0,0.0,75347.3,415.0
+baz_kurak_sicak_esnek,baz,Baz 2030,kurak_sicak,Kurak yılda sıcak hafta (talep +%5),+2 GW esneklik,02 Aug,2021,72.8,95.0,24,6,0.0,0,0.0,75347.3,358.8
+kotu_normal_mevcut,kotu,Kötü 2030,normal,Sıradan bir hafta (karşılaştırma),mevcut sistem,23 May,2022,82.9,115.5,0,9,0.0,0,0.0,59238.4,948.9
+kotu_normal_esnek,kotu,Kötü 2030,normal,Sıradan bir hafta (karşılaştırma),+2 GW esneklik,23 May,2022,83.4,112.4,0,7,0.0,0,0.0,59238.4,843.2
+kotu_kis_karanlik_mevcut,kotu,Kötü 2030,kis_karanlik,Rüzgârsız ve bulutlu kış haftası,mevcut sistem,17 Dec,2020,134.6,138.0,140,0,183.5,63,9458.8,66074.7,
+kotu_kis_karanlik_esnek,kotu,Kötü 2030,kis_karanlik,Rüzgârsız ve bulutlu kış haftası,+2 GW esneklik,17 Dec,2020,134.8,138.0,141,0,166.9,57,7593.3,66074.7,
+kotu_sicak_dalga_mevcut,kotu,Kötü 2030,sicak_dalga,Sıcak hava dalgası (talep +%7),mevcut sistem,24 Jul,2025,128.8,138.0,114,0,387.0,75,21847.5,79628.4,
+kotu_sicak_dalga_esnek,kotu,Kötü 2030,sicak_dalga,Sıcak hava dalgası (talep +%7),+2 GW esneklik,24 Jul,2025,130.1,138.0,116,0,364.6,75,21847.5,79628.4,
+kotu_gaz_kesinti_mevcut,kotu,Kötü 2030,gaz_kesinti,Gaz arzı kesintisi (gaz santralleri −%40),mevcut sistem,27 Jan,2022,129.4,138.0,100,0,141.9,62,10059.1,60275.7,
+kotu_gaz_kesinti_esnek,kotu,Kötü 2030,gaz_kesinti,Gaz arzı kesintisi (gaz santralleri −%40),+2 GW esneklik,27 Jan,2022,130.5,138.0,102,0,120.1,54,8193.7,60275.7,
+kotu_santral_kaybi_mevcut,kotu,Kötü 2030,santral_kaybi,Büyük santral kaybı (−4.4 GW),mevcut sistem,24 Jul,2025,126.6,138.0,108,0,288.9,62,19990.8,74419.1,
+kotu_santral_kaybi_esnek,kotu,Kötü 2030,santral_kaybi,Büyük santral kaybı (−4.4 GW),+2 GW esneklik,24 Jul,2025,127.2,138.0,108,0,270.2,62,19990.8,74419.1,
+kotu_kurak_sicak_mevcut,kotu,Kötü 2030,kurak_sicak,Kurak yılda sıcak hafta (talep +%5),mevcut sistem,02 Aug,2021,130.4,138.0,118,0,245.5,74,17168.7,78724.2,
+kotu_kurak_sicak_esnek,kotu,Kötü 2030,kurak_sicak,Kurak yılda sıcak hafta (talep +%5),+2 GW esneklik,02 Aug,2021,131.2,138.0,119,0,225.0,74,17168.7,78724.2,

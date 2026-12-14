@@ -1,0 +1,179 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Türkiye VPP Analizi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="EPİAŞ verisiyle Türkiye elektrik piyasası: güneşin fiyata etkisi, dengesizlik, fiyat tahmini, toplayıcı ve batarya simülasyonu, 2035 senaryoları.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..750&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EDF2F6;--ink:#1D2B38;--soft:#55636F;--line:#C6D3DE;--grid:#0F2C4C;--sun:#E8A317;--sun-ink:#8A5A00;--paper:#F7F9FB}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1B28;--ink:#E3EAF0;--soft:#9AABBB;--line:#2A3D50;--grid:#9CC3E6;--sun:#F2B23A;--sun-ink:#F2B23A;--paper:#132436;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1B28;--ink:#E3EAF0;--soft:#9AABBB;--line:#2A3D50;--grid:#9CC3E6;--sun:#F2B23A;--sun-ink:#F2B23A;--paper:#132436;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-size:18px;line-height:1.55;font-variation-settings:"wdth" 100}
+a{color:var(--grid);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.f-row>div,.cols>div{min-width:0}
+header.top{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.mark{font-weight:700;font-variation-settings:"wdth" 118;color:var(--grid);text-decoration:none;font-size:19px}
+nav a{color:var(--soft);text-decoration:none;margin-left:22px;font-size:16px}
+nav a:hover{color:var(--ink);text-decoration:underline}
+.hero{padding:72px 0 40px}
+.hero h1{font-size:clamp(40px,6.2vw,80px);line-height:1.02;margin:0 0 24px;font-weight:700;font-variation-settings:"wdth" 122;color:var(--grid);max-width:16ch;letter-spacing:-0.01em}
+.hero .lede{font-size:21px;max-width:58ch;color:var(--soft);margin:0}
+.chart{margin:48px 0 8px;position:relative}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart .cap{font-size:15px;color:var(--soft);margin-top:10px;max-width:70ch}
+.cta{display:flex;gap:16px;flex-wrap:wrap;margin:36px 0 0}
+.btn{display:inline-block;padding:13px 22px;border:2px solid var(--grid);color:var(--grid);text-decoration:none;font-weight:600;border-radius:4px}
+.btn.primary{background:var(--grid);color:var(--bg)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;margin:0 0 12px;font-variation-settings:"wdth" 115;font-weight:700;color:var(--grid)}
+section .intro{color:var(--soft);max-width:62ch;margin:0 0 40px}
+.f-row{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:32px;padding:28px 0;border-top:1px solid var(--line)}
+.f-row:first-of-type{border-top:none}
+.f-num{margin:0;font-size:clamp(32px,3.6vw,46px);font-weight:700;font-variation-settings:"wdth" 75;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.f-row h3{margin:0 0 6px;font-size:22px;font-weight:650}
+.f-row p{margin:0;max-width:64ch}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cols h3{font-size:20px;margin:0 0 8px}
+.cols ul{margin:0;padding-left:20px} .cols li{margin-bottom:8px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:28px 32px;border-radius:6px}
+code{font-size:15px;background:var(--paper);border:1px solid var(--line);padding:2px 6px;border-radius:3px}
+footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--soft);font-size:15px}
+@media (max-width:760px){.f-row,.cols{grid-template-columns:1fr;gap:12px} nav a{margin:0 16px 0 0} .hero{padding-top:44px}}
+@media (prefers-reduced-motion:no-preference){#l26{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.2s .3s cubic-bezier(.4,0,.2,1) forwards} @keyframes draw{to{stroke-dashoffset:0}}}
+</style>
+<div class="wrap">
+<header class="top">
+  <a class="mark" href="./">Türkiye VPP Analizi</a>
+  <nav aria-label="Sayfa"><a href="#bulgular">Bulgular</a><a href="analiz/">Analiz panosu</a><a href="#yontem">Yöntem</a><a href="#kod">Kod ve veri</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Güneş, öğle saatini en ucuz elektriğe çevirdi</h1>
+  <p class="lede">EPİAŞ'ın 2016'dan bu yana saatlik verisiyle Türkiye elektrik piyasasında neyin değiştiğini, sanal santrallerin (toplayıcıların) ve bataryaların bu değişimden nasıl para kazanabileceğini ve 2035'te neyle karşılaşacağımızı inceledik.</p>
+  <figure class="chart" aria-label="Gün içi fiyat profili: 2016 ve 2026">
+    <svg id="duck" viewBox="0 0 1000 420" role="img" aria-labelledby="duck-t"><title id="duck-t">Saatlik ortalama fiyatın yıllık ortalamaya oranı. 2016'da öğle pahalı, 2026'da öğle en ucuz saat.</title></svg>
+    <figcaption class="cap">Saatlik ortalama fiyat ÷ o yılın ortalaması (1 = ortalama). 2026: 1 Ocak – 28 Ekim. Kaynak: EPİAŞ Şeffaflık Platformu.</figcaption>
+  </figure>
+  <div class="cta"><a class="btn primary" href="analiz/">Analiz panosunu aç</a><a class="btn" href="https://colab.research.google.com/github/ilginakkyn/PTF-Denemeler/blob/main/PTF_arz_talep_analizi%20(3).ipynb">Colab'da kendin çalıştır</a></div>
+</div>
+
+<section id="bulgular">
+  <h2>Yedi bulgu</h2>
+  <p class="intro">Her sayı EPİAŞ verisinden ya da bu veriyle kurulan modellerden geliyor; ayrıntısı ve grafiği analiz panosunda.</p>
+      <div class="f-row">
+        <p class="f-num">1,14 → 0,49</p>
+        <div><h3>Öğle fiyatı ortalamanın yarısına indi</h3><p>2016'da öğle saati günün pahalı saatlerindendi. 2026'da 12:00 fiyatı yıllık ortalamanın 0,49 katı; sıfır fiyatlı saat sayısı 2025'te 87, 2026'da 28 Ekim'e kadar 449.</p></div>
+      </div>
+      <div class="f-row">
+        <p class="f-num">%13 → %22</p>
+        <div><h3>Tahmin hatası iki kat pahalı</h3><p>Gerçek SMF ve sistem yönüyle, fazla üretimin dengesizlik bedeli PTF'nin 2025'te %13'ü, yeni formülle 2026'da %22'si. Eksik üretimde %10'dan %25'e.</p></div>
+      </div>
+      <div class="f-row">
+        <p class="f-num">7,70 $</p>
+        <div><h3>Ertesi günün fiyatı, ortalama 7–8 $ hatayla</h3><p>Fiyat geçmişi, TEİAŞ yük tahmini ve takvimle kurulan model, iki yıllık testte naif yöntemden %28 daha isabetli (10,67 $). Hava tahmini kullanan açık model Puant ile aynı seviyede (7,69 $).</p></div>
+      </div>
+      <div class="f-row">
+        <p class="f-num">%37</p>
+        <div><h3>Toplamanın değeri çeşitlilikte</h3><p>40 dağınık güneş santrali tek portföyde dengesizliği %37 azaltıyor (varsayıma göre %21–46); aynı tesisler tek bölgedeyse yalnız %11. Gerçek fiyatlarla kazanç gelirin %1,6'i: tek başına iş modeli değil.</p></div>
+      </div>
+      <div class="f-row">
+        <p class="f-num">362 bin $</p>
+        <div><h3>Bataryanın parası frekans rezervinde</h3><p>Yalnız arbitrajla 2 saatlik batarya MW başına yılda 28 bin $ kazanıyor ve ömründe geri ödemiyor. Birincil frekans kontrolüyle 362 bin $, yaklaşık 2 yılda geri ödeme. Ama pazar küçük: PFK ~392 MW, SFK ~981 MW; 2028 batarya hedefi 10 GW.</p></div>
+      </div>
+      <div class="f-row">
+        <p class="f-num">2.516</p>
+        <div><h3>2035'te sorun fiyat değil, esneklik</h3><p>120 GW rüzgâr+güneş ve 510 TWh talepte, depolama 7,5 GW'ta kalırsa yılda 2.516 sıfır fiyatlı saat ve 12,5 TWh kısıntı; güneş ortalamanın 0,34 katına satıyor. 20 GW / 4 saat depolamayla kısıntı 4,3 TWh.</p></div>
+      </div>
+      <div class="f-row">
+        <p class="f-num">39–102 $</p>
+        <div><h3>Gelecek tek bir sayı değil</h3><p>Üç tutarlı senaryo ve on hava yılıyla 2030 ortalama fiyatı iyi senaryoda 39 $, bazda 52 $, kötüde 102 $. Kötü senaryoda yeni güvenilir kapasite gelmezse en zor saatlerde 24 GW'a varan açık çıkıyor; stres haftalarında fiyat tavana dayanıyor.</p></div>
+      </div>
+</section>
+
+<section id="yontem">
+  <h2>Nasıl yaptık</h2>
+  <p class="intro">Dört model, tek veri tabanı. Her şey boş bir klasörde tek komutla yeniden üretilebiliyor; iki çalıştırmanın sonuçları bayt bayt aynı.</p>
+  <div class="cols">
+    <div>
+      <h3>Veri</h3>
+      <ul>
+        <li>EPİAŞ Şeffaflık Platformu, 2016 – 28 Ekim 2026, saatlik: PTF, SMF, sistem yönü, kaynak bazlı üretim, tüketim, yük tahmini, KGÜP, PFK/SFK fiyat ve miktarları.</li>
+        <li>Lisanslı GES ve rüzgâr tahminleri: Puant açık modeli (MIT).</li>
+        <li>Nüfus ağırlıklı sıcaklık ve ışınım: Çetin, Sağlam, Oğuz (CC BY 4.0; Open-Meteo/ERA5).</li>
+        <li>Doğrulama: yıllık PTF ortalamaları 2019–2024 EPİAŞ raporlarıyla birebir.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Modeller</h3>
+      <ul>
+        <li>Gün öncesi fiyat: LightGBM + doğrusal model, her ay yalnız geçmiş veriyle yeniden eğitim (Eyl 2024 – Ağu 2026).</li>
+        <li>Toplayıcı: gerçek ulusal GES tahmin hatası üzerine bölgesel ve tesis düzeyinde bulut sapmaları; gerçek dengesizlik fiyatları.</li>
+        <li>Batarya: arbitraj ve frekans rezervinin günlük birlikte optimizasyonu, gerçek fiyatlarla uzlaştırma.</li>
+        <li>2035: saatlik merit-order + baraj + depolama + ticaret modeli, 2025'e kalibre.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:40px">
+    <h3 style="margin:0 0 8px;font-size:20px">Diğer kaynaklarla karşılaştırma</h3>
+    <p style="margin:0;max-width:72ch">APLUS Enerji'nin Aralık 2025 sunumunda güneşin yakaladığı fiyat oranı 2024 için ~0,91; bizim lisanslı GES hesabımız da 0,91. APLUS ve Cumhurbaşkanlığı Yatırım Ofisi'nin Energy Sector Report 2026'sına göre 2028 batarya hedefi 10 GW ve Nisan 2026 itibarıyla 36 toplayıcı lisansı var: frekans rezervi pazarının birkaç katı kapasite yolda.</p>
+  </div>
+  <p style="margin-top:32px;color:var(--soft);max-width:72ch">Sınırlar: fiyat modeli hava tahmini kullanmıyor; 2035 modeli maliyet bazlı ve gün içi farkı olduğundan düşük gösteriyor; 2026 dengesizlik bedeli saatlik SMF ile hesaplandığı için bir alt sınır; tesis düzeyindeki bulut sapmaları varsayım. Ayrıntılar panonun "Yöntem ve sınırlar" sekmesinde.</p>
+</section>
+
+<section id="kod">
+  <h2>Kod ve veri</h2>
+  <p class="intro">Açık kaynak. Colab'da çalıştırabilirsin.</p>
+  <div class="cols">
+    <div>
+      <h3>Veri</h3>
+      <p>Panodaki her sayı <code>docs/analiz/data/</code> klasöründeki CSV dosyalarından gelir. Veri hazırlama ve model kodu GitHub deposunda (<code>scripts/</code>); arz-talep analizini Colab defterinde adım adım çalıştırabilirsin.</p>
+    </div>
+    <div>
+      <h3>Bağlantılar</h3>
+      <ul>
+        <li><a href="https://github.com/ilginakkyn/PTF_Denemeler">GitHub deposu (kod ve veri)</a></li>
+        <li><a href="https://colab.research.google.com/github/ilginakkyn/PTF-Denemeler/blob/main/PTF_arz_talep_analizi%20(3).ipynb">Colab defteri</a></li>
+        <li><a href="analiz/">Etkileşimli analiz panosu</a></li>
+        <li><a href="https://seffaflik.epias.com.tr">EPİAŞ Şeffaflık Platformu</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Araştırma çalışmasıdır, yatırım tavsiyesi değildir. Kod MIT lisanslı; veri kaynakları yukarıda. Son güncelleme: 29.10.2026.</p>
+</footer>
+</div>
+
+<script>
+(function () {
+  const P = {"2016": [1.072, 0.913, 0.786, 0.606, 0.561, 0.528, 0.508, 0.761, 0.976, 1.221, 1.306, 1.377, 1.139, 1.193, 1.274, 1.223, 1.19, 1.132, 1.079, 1.082, 1.13, 1.073, 1.011, 0.86], "2026": [1.147, 0.992, 0.881, 0.884, 0.894, 0.928, 0.938, 0.762, 0.967, 0.842, 0.683, 0.699, 0.489, 0.638, 0.766, 0.728, 0.931, 1.22, 1.329, 1.618, 1.694, 1.615, 1.28, 1.075]};
+  const svg = document.getElementById('duck'), NS = 'http://www.w3.org/2000/svg';
+  const W = 1000, H = 420, L = 56, R = 120, T = 20, B = 44, lo = 0.4, hi = 1.8;
+  const x = (h) => L + h * (W - L - R) / 23, y = (v) => T + (hi - v) / (hi - lo) * (H - T - B);
+  const el = (n, a, txt) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (txt) e.textContent = txt; svg.appendChild(e); return e; };
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  [0.5, 1.0, 1.5].forEach((v) => {
+    el('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: css('--line'), 'stroke-width': v === 1 ? 1.5 : 1, 'stroke-dasharray': v === 1 ? '' : '3 5' });
+    el('text', { x: L - 12, y: y(v) + 5, 'text-anchor': 'end', fill: css('--soft'), 'font-size': 15 }, v.toFixed(1).replace('.', ','));
+  });
+  [0, 6, 12, 18, 23].forEach((h) => el('text', { x: x(h), y: H - 14, 'text-anchor': 'middle', fill: css('--soft'), 'font-size': 15 }, String(h).padStart(2, '0') + ':00'));
+  const d = (arr) => arr.map((v, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ',' + y(v).toFixed(1)).join(' ');
+  el('path', { d: d(P['2016']), fill: 'none', stroke: css('--soft'), 'stroke-width': 3, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', opacity: 0.75 });
+  const p26 = el('path', { id: 'l26', d: d(P['2026']), fill: 'none', stroke: css('--sun'), 'stroke-width': 6, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' });
+  p26.style.setProperty('--len', p26.getTotalLength());
+  el('text', { x: x(23) + 12, y: y(P['2016'][23]) + 22, fill: css('--soft'), 'font-size': 18, 'font-weight': 600 }, '2016');
+  el('text', { x: x(23) + 12, y: y(P['2026'][23]) - 8, fill: css('--sun-ink'), 'font-size': 18, 'font-weight': 700 }, '2026');
+  const m = P['2026'][12];
+  el('circle', { cx: x(12), cy: y(m), r: 7, fill: css('--sun') });
+  el('text', { x: x(12), y: y(m) + 34, 'text-anchor': 'middle', fill: css('--ink'), 'font-size': 17, 'font-weight': 600 }, "12:00'de ortalamanın " + m.toFixed(2).replace('.', ',') + ' katı');
+})();
+</script>
+
+</body></html>
