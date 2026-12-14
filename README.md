@@ -9,7 +9,7 @@ gün öncesi fiyat (PTF) tahmini, toplayıcı (sanal santral) portföyü, batary
 | Colab defteri | [Colab'da aç](https://colab.research.google.com/github/ilginakkyn/PTF-Denemeler/blob/main/PTF_arz_talep_analizi%20(3).ipynb) |
 | Veri tabloları (CSV) | [`docs/analiz/data/`](docs/analiz/data) |
 
-> Bu sayfadaki tüm grafikler GitHub'da doğrudan görünür. Etkileşimli pano için siteyi aç (aşağıda **Siteyi yayımlamak**).
+
 
 ## Ana bulgular
 
